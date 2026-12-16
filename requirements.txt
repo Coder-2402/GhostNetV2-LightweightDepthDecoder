@@ -1,0 +1,11 @@
+# Core dependencies for real-time inference (realtime_webcam_depth.py)
+torch>=2.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Optional: uncomment below if running notebooks/GhostNetFinal.ipynb locally
+# matplotlib>=3.7.0
+# scipy>=1.10.0
+# h5py>=3.8.0
+# Pillow>=10.0.0
+# tqdm>=4.65.0

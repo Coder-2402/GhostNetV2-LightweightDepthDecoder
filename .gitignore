@@ -1,0 +1,26 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Hasil screenshot demo lokal (tombol S pada realtime_webcam_depth.py)
+demo_depth_*.png
+
+# Dataset & file besar lokal
+data/
+dataset/
+*.mat
+*.h5
+
+# File sistem & IDE
+.DS_Store
+Thumbs.db
+.vscode/
