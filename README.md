@@ -44,9 +44,9 @@ Perbandingan tiga varian model yang tersedia di folder `weights/` pada data eval
 
 | Varian Model | Berkas Bobot | Ukuran File | Parameter | RMSE (m) ↓ | Abs Rel ↓ | $\delta < 1.25$ ↑ |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Baseline (Tanpa DFCA)** | `ghostnet_baseline_nodfca.pth` | ~444 KB | `...` | `...` | `...` | `...` |
-| **Baseline + DFCA** | `ghostnet_baseline_dfca.pth` | ~473 KB | `...` | `...` | `...` | `...` |
-| **Usulan (DFCA + Lite-ASPP)** | `ghostnet_depth_model_aspp.pth` | ~1,40 MB | **0,338M** | **`...`** | **`...`** | **`...`** |
+| **Baseline (Tanpa DFCA)** | `ghostnet_baseline_nodfca.pth` | ~444 KB | 0,104M | 1.0027 | 0.3344	 | 47,79% |
+| **Baseline + DFCA** | `ghostnet_baseline_dfca.pth` | ~473 KB | 0,107M | 0.9474 | **0.3004** | 51,61% |
+| **Usulan (DFCA + Lite-ASPP)** | `ghostnet_depth_model_aspp.pth` | ~1,40 MB | **0,338M** | **0.8683** | 0.3072 | **55,71%** |
 
 <!-- Opsional: Aktifkan baris di bawah untuk menampilkan perbandingan visual RGB vs Ground Truth vs Prediksi -->
 <!--
