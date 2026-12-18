@@ -3,8 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8.svg)](https://opencv.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<username-github>/<nama-repo>/blob/main/notebooks/GhostNetFinal.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Coder-2402/GhostNetV2-LightweightDepthDecoder/blob/main/notebooks/GhostNetFinal.ipynb)
 
 Model estimasi kedalaman monokular (*monocular depth estimation*) ultra-ringan berbasis **GhostNetV2**, **Decoupled Fully Connected (DFC) Attention**, dan **Lite-ASPP** yang dilatih pada dataset **NYU Depth V2**. Dirancang agar efisien untuk inferensi *real-time* (sekitar **0,338 juta parameter** pada model usulan), repositori ini dilengkapi skrip demo kamera interaktif dengan *post-processing* **Fast 3-Channel Color Guided Upsampling** untuk menajamkan tepi objek pada resolusi penuh.
 
